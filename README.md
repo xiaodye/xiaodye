@@ -16,7 +16,6 @@
 ## About me
 
 - 一名前端开发者，正在从前端向全栈、Agent 开发、3D 可视化拓展。
-- 目前正在学习 WebGL、Three.js 与 Blender。
 
 ## GitHub overview
 
