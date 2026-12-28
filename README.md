@@ -24,6 +24,16 @@
   <img height="165" src="https://github-readme-stats-xiaodye.vercel.app/api/top-langs/?username=xiaodye&layout=compact&langs_count=8&hide=html&hide_border=true&theme=transparent" alt="Top languages" />
 </div>
 
+## AI Token Usage
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-tokens-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ai-tokens-light.svg" />
+    <img width="100%" src="./assets/ai-tokens-light.svg" alt="AI Token Usage Dashboard" />
+  </picture>
+</div>
+
 ## Toolbox
 
 <p align="center">
