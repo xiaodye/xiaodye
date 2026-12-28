@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_DIR="/Users/lansen/Desktop/code/xiaodye"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 OUT_DIR="${REPO_DIR}/assets"
 PYTHON_BIN="/Library/Frameworks/Python.framework/Versions/3.14/bin/python3"
 
