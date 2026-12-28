@@ -27,7 +27,7 @@ cd "${REPO_DIR}"
 "${TOKSCALE_BIN}" antigravity sync --no-spinner >/dev/null 2>&1 || true
 
 # Pull latest remote changes cleanly before generating
-git pull --rebase --autostash origin main >/dev/null 2>&1 || true
+git -c http.version=HTTP/1.1 pull --rebase --autostash origin main >/dev/null 2>&1 || true
 
 # Regenerate light & dark SVG dashboards
 "${PYTHON_BIN}" "${REPO_DIR}/scripts/generate_token_svg.py" \
@@ -39,7 +39,7 @@ if ! git diff --quiet -- assets/ai-tokens-light.svg assets/ai-tokens-dark.svg 2>
    [[ -n "$(git ls-files --others --exclude-standard assets/ai-tokens-light.svg assets/ai-tokens-dark.svg)" ]]; then
   git add assets/ai-tokens-light.svg assets/ai-tokens-dark.svg
   git commit -m "chore: update AI token usage dashboard ($(date +%Y-%m-%d))"
-  git push origin main
+  git -c http.version=HTTP/1.1 push origin main
   echo "[ok] Pushed updated AI token usage SVGs to GitHub."
 else
   echo "[ok] No token usage changes; skipping push."
