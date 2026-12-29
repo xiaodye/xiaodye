@@ -19,7 +19,7 @@
 
 - **[ai-photo-workspace](https://github.com/xiaodye/ai-photo-workspace)**：AI 营销素材与图像编辑工作台，支持自然语言修图与画布精修 · [在线体验](https://app.x-pages.cc.cd)
 - **[runeclaw](https://github.com/xiaodye/runeclaw)**：本地 Super Agent，支持 CLI / 飞书 Bot、记忆、RAG、MCP 与子 Agent 调度 · [npm](https://www.npmjs.com/package/@xiaodye/runeclaw)
-- **[etf-sentinel](https://github.com/xiaodye/etf-sentinel)**：A 股国家队宽基 ETF 实时资金流向监控与盘后官方份额复盘系统
+- **[etf-sentinel](https://github.com/xiaodye/etf-sentinel)**：A 股国家队宽基 ETF 实时资金流向监控与盘后官方份额复盘系统 · [Docker 自托管](https://github.com/xiaodye/etf-sentinel#快速开始) · **Docker自托管** 
 - **[resume-studio](https://github.com/xiaodye/resume-studio)**：纯前端 A4 简历工作台，支持所见即所得直编与原生高清 PDF 导出 · [在线体验](https://resume.x-pages.cc.cd/)
 - **[3D-rainy-night-konbini](https://github.com/xiaodye/3D-rainy-night-konbini)**：Three.js 实时渲染的交互式 3D 雨夜便利店微缩景观 · [在线体验](https://rainy-night-konbini.vercel.app)
 
