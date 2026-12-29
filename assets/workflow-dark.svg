@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="472" viewBox="0 0 840 472" role="img" aria-label="AI Coding Workflow">
+<defs>
+<style>.sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif; }.mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }</style>
+<marker id="arrow-main" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8b949e"/></marker>
+<marker id="arrow-opt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#6e7681"/></marker>
+<marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#60a5fa"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="839" height="471" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="24" y="34" class="sans" font-size="15.5" font-weight="600" fill="#f0f6fc">AI Coding Workflow</text>
+<rect x="180.0" y="19.0" width="88.0" height="20.0" rx="10.0" fill="#172554"/>
+<text x="224.0" y="32.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#93c5fd">Idea → Ship</text>
+<rect x="514" y="25" width="14" height="9" rx="2.5" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+<text x="533" y="33" class="sans" font-size="10.5" fill="#8b949e">必经主干</text>
+<rect x="588" y="25" width="14" height="9" rx="2.5" fill="#161b22" stroke="#484f58" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="607" y="33" class="sans" font-size="10.5" fill="#8b949e">按需可选</text>
+<rect x="662" y="25" width="14" height="9" rx="2.5" fill="#111927" stroke="#3b82f6" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="681" y="33" class="sans" font-size="10.5" fill="#8b949e">新会话边界</text>
+<rect x="748" y="25" width="14" height="9" rx="2.5" fill="#241318" stroke="#fb7185" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="767" y="33" class="sans" font-size="10.5" fill="#8b949e">写歪回滚</text>
+<line x1="24" y1="50" x2="816" y2="50" stroke="#21262d" stroke-width="1"/>
+<text x="24" y="70" class="sans" font-size="10.5" font-weight="600" letter-spacing="0.3" fill="#8b949e">UPSTREAM · 探索与规划（当前会话对齐）</text>
+<rect x="24.0" y="80.0" width="160.0" height="92.0" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+<rect x="36.0" y="91.0" width="24.0" height="16.0" rx="8.0" fill="#f0f6fc"/>
+<text x="48.0" y="102.3" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0d1117">00</text>
+<rect x="124.0" y="91.0" width="50.0" height="16.0" rx="8.0" fill="#21262d"/>
+<text x="149.0" y="102.2" text-anchor="middle" class="sans" font-size="9" font-weight="500" fill="#a1aab4">每仓一次</text>
+<text x="36.0" y="126.0" class="sans" font-size="13" font-weight="600" fill="#f0f6fc">项目初始化</text>
+<text x="36.0" y="144.0" class="mono" font-size="10.5" font-weight="500" fill="#93c5fd">git init · setup</text>
+<text x="36.0" y="160.0" class="sans" font-size="10" fill="#8b949e">Local .scratch · AGENTS</text>
+<rect x="208.0" y="80.0" width="168.0" height="92.0" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+<rect x="220.0" y="91.0" width="24.0" height="16.0" rx="8.0" fill="#f0f6fc"/>
+<text x="232.0" y="102.3" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0d1117">01</text>
+<text x="220.0" y="126.0" class="sans" font-size="13" font-weight="600" fill="#f0f6fc">反向拷问对齐</text>
+<text x="220.0" y="144.0" class="mono" font-size="10.5" font-weight="500" fill="#93c5fd">/grill-me</text>
+<text x="220.0" y="160.0" class="sans" font-size="10" fill="#8b949e">AI 查事实 · 你拍板决策</text>
+<rect x="400.0" y="80.0" width="180.0" height="92.0" rx="8" fill="#161b22" stroke="#484f58" stroke-width="1.2" stroke-dasharray="5 3"/>
+<rect x="412.0" y="91.0" width="24.0" height="16.0" rx="8.0" fill="#21262d"/>
+<text x="424.0" y="102.3" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#a1aab4">02</text>
+<rect x="536.0" y="91.0" width="34.0" height="16.0" rx="8.0" fill="#21262d"/>
+<text x="553.0" y="102.2" text-anchor="middle" class="sans" font-size="9" font-weight="500" fill="#a1aab4">按需</text>
+<text x="412.0" y="126.0" class="sans" font-size="13" font-weight="600" fill="#f0f6fc">一次性原型试错</text>
+<text x="412.0" y="144.0" class="mono" font-size="10.5" font-weight="500" fill="#93c5fd">prototype</text>
+<text x="412.0" y="160.0" class="sans" font-size="10" fill="#8b949e">逻辑 Demo / 项目内 3 套 UI</text>
+<rect x="604.0" y="80.0" width="212.0" height="92.0" rx="8" fill="#161b22" stroke="#484f58" stroke-width="1.2" stroke-dasharray="5 3"/>
+<rect x="616.0" y="91.0" width="24.0" height="16.0" rx="8.0" fill="#21262d"/>
+<text x="628.0" y="102.3" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#a1aab4">03</text>
+<rect x="772.0" y="91.0" width="34.0" height="16.0" rx="8.0" fill="#21262d"/>
+<text x="789.0" y="102.2" text-anchor="middle" class="sans" font-size="9" font-weight="500" fill="#a1aab4">按需</text>
+<text x="616.0" y="126.0" class="sans" font-size="13" font-weight="600" fill="#f0f6fc">冻结规格 &amp; 垂直拆票</text>
+<text x="616.0" y="144.0" class="mono" font-size="10.5" font-weight="500" fill="#93c5fd">to-spec · to-tickets</text>
+<text x="616.0" y="160.0" class="sans" font-size="10" fill="#8b949e">三合一 Spec · 单会话垂直切片</text>
+<line x1="184" y1="126.0" x2="205" y2="126.0" stroke="#8b949e" stroke-width="1.4" marker-end="url(#arrow-main)"/>
+<line x1="376" y1="126.0" x2="397" y2="126.0" stroke="#6e7681" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arrow-opt)"/>
+<line x1="580" y1="126.0" x2="601" y2="126.0" stroke="#6e7681" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arrow-opt)"/>
+<line x1="256" y1="172" x2="256" y2="219" stroke="#6e7681" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arrow-opt)"/>
+<rect x="134.0" y="187.0" width="114.0" height="18.0" rx="9.0" fill="#21262d"/>
+<text x="191.0" y="199.3" text-anchor="middle" class="sans" font-size="9.5" font-weight="500" fill="#a1aab4">小改动跳过 02 / 03</text>
+<path d="M 710 172 L 710 190 Q 710 196 704 196 L 352 196 Q 346 196 346 202 L 346 219" fill="none" stroke="#60a5fa" stroke-width="1.5" marker-end="url(#arrow-accent)"/>
+<rect x="458.0" y="186.0" width="158.0" height="20.0" rx="10.0" fill="#172554" stroke="#3b82f6" stroke-width="1"/>
+<text x="537.0" y="199.5" text-anchor="middle" class="sans" font-size="10" font-weight="600" fill="#93c5fd">✦ 新开干净会话 · 隔离上下文</text>
+<rect x="24" y="224" width="412" height="226" rx="10" fill="#111927" stroke="#3b82f6" stroke-width="1.4" stroke-dasharray="6 3"/>
+<rect x="38.0" y="236.0" width="24.0" height="17.0" rx="8.5" fill="#3b82f6"/>
+<text x="50.0" y="247.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#ffffff">04</text>
+<text x="69" y="248.5" class="sans" font-size="12.5" font-weight="600" fill="#f0f6fc">逐票执行循环</text>
+<rect x="152.0" y="236.0" width="70.0" height="17.0" rx="8.5" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="187.0" y="247.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#93c5fd">implement</text>
+<rect x="352.0" y="236.0" width="70.0" height="17.0" rx="8.5" fill="#172554"/>
+<text x="387.0" y="247.8" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#93c5fd">新执行会话</text>
+<rect x="38" y="266" width="118" height="78" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="48" y="290" class="sans" font-size="12" font-weight="600" fill="#f0f6fc">高层 Seam TDD</text>
+<text x="48" y="309" class="mono" font-size="10.5" font-weight="500" fill="#93c5fd">tdd</text>
+<text x="48" y="328" class="sans" font-size="9.8" fill="#8b949e">红→绿 · 测对外行为</text>
+<rect x="171" y="266" width="118" height="78" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="181" y="290" class="sans" font-size="12" font-weight="600" fill="#f0f6fc">单票双轴审查</text>
+<text x="181" y="309" class="mono" font-size="10.5" font-weight="500" fill="#93c5fd">code-review</text>
+<text x="181" y="328" class="sans" font-size="9.8" fill="#8b949e">规范 + Spec 并行</text>
+<rect x="304" y="266" width="118" height="78" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="314" y="290" class="sans" font-size="12" font-weight="600" fill="#f0f6fc">独立存档点</text>
+<text x="314" y="309" class="mono" font-size="10.5" font-weight="500" fill="#93c5fd">git commit</text>
+<text x="314" y="328" class="sans" font-size="9.8" fill="#8b949e">1 票 1 Commit</text>
+<line x1="156" y1="305.0" x2="168" y2="305.0" stroke="#8b949e" stroke-width="1.3" marker-end="url(#arrow-main)"/>
+<line x1="289" y1="305.0" x2="301" y2="305.0" stroke="#8b949e" stroke-width="1.3" marker-end="url(#arrow-main)"/>
+<path d="M 363 344 L 363 360 Q 363 366 357 366 L 103 366 Q 97 366 97 360 L 97 347" fill="none" stroke="#60a5fa" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arrow-accent)"/>
+<rect x="108.0" y="356.0" width="244.0" height="19.0" rx="9.5" fill="#0d1117" stroke="#3b82f6" stroke-width="1"/>
+<text x="230.0" y="368.7" text-anchor="middle" class="sans" font-size="9.2" font-weight="500" fill="#93c5fd">↻ 逐票确认推进（过长再 /compact 或换会话）</text>
+<rect x="38" y="392" width="384" height="44" rx="7" fill="#241318" stroke="#fb7185" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="50" y="410" class="sans" font-size="10.5" font-weight="600" fill="#fda4af">↺ 写歪止损机制（绝不在脏会话里硬扯）</text>
+<text x="50" y="426" class="sans" font-size="10" fill="#c9d1d9">git reset / checkout 回滚存档 → 补强 Spec/Ticket → 换新会话重来</text>
+<line x1="436" y1="336" x2="466" y2="336" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow-main)"/>
+<text x="451" y="326" text-anchor="middle" class="sans" font-size="9" fill="#8b949e">全票</text>
+<text x="451" y="349" text-anchor="middle" class="sans" font-size="9" fill="#8b949e">完成</text>
+<rect x="470" y="224" width="346" height="226" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+<rect x="484.0" y="236.0" width="24.0" height="17.0" rx="8.5" fill="#f0f6fc"/>
+<text x="496.0" y="247.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0d1117">05</text>
+<text x="515" y="248.5" class="sans" font-size="12.5" font-weight="600" fill="#f0f6fc">整单验收与收尾</text>
+<rect x="744.0" y="236.0" width="58.0" height="17.0" rx="8.5" fill="#132e1e"/>
+<text x="773.0" y="247.8" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#56d364">合主干前</text>
+<rect x="484" y="256" width="318" height="28" rx="6" fill="#132e1e" stroke="#56d364" stroke-opacity="0.35" stroke-width="1"/>
+<text x="493" y="273.5" class="sans" font-size="9.5" font-weight="600" fill="#56d364">✓ 基线：lint/format · typecheck · 测试 · build · 人工确认</text>
+<rect x="484" y="294" width="318" height="43" rx="7" fill="#0d1117" stroke="#484f58" stroke-width="1.1" stroke-dasharray="5 3"/>
+<rect x="494.0" y="299.5" width="124.5" height="16.0" rx="8.0" fill="#172554"/>
+<text x="556.2" y="310.7" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#93c5fd">/open-code-review</text>
+<text x="626.5" y="311.5" class="sans" font-size="11.2" font-weight="600" fill="#f0f6fc">深度审查</text>
+<rect x="760.0" y="299.5" width="34.0" height="15.0" rx="7.5" fill="#21262d"/>
+<text x="777.0" y="310.1" text-anchor="middle" class="sans" font-size="8.8" font-weight="500" fill="#a1aab4">按需</text>
+<text x="494" y="328.5" class="sans" font-size="9.8" fill="#8b949e">大改动 / 核心 PR：跨模型查缺陷 · 行为影响面</text>
+<rect x="484" y="345" width="318" height="43" rx="7" fill="#0d1117" stroke="#484f58" stroke-width="1.1" stroke-dasharray="5 3"/>
+<rect x="494.0" y="350.5" width="92.0" height="16.0" rx="8.0" fill="#172554"/>
+<text x="540.0" y="361.7" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#93c5fd">/ego-browser</text>
+<text x="594.0" y="362.5" class="sans" font-size="11.2" font-weight="600" fill="#f0f6fc">真实浏览器 QA</text>
+<rect x="760.0" y="350.5" width="34.0" height="15.0" rx="7.5" fill="#21262d"/>
+<text x="777.0" y="361.1" text-anchor="middle" class="sans" font-size="8.8" font-weight="500" fill="#a1aab4">按需</text>
+<text x="494" y="379.5" class="sans" font-size="9.8" fill="#8b949e">重交互 / 联调：复用登录态真点 · 测坏路径</text>
+<rect x="484" y="396" width="318" height="43" rx="7" fill="#0d1117" stroke="#484f58" stroke-width="1.1" stroke-dasharray="5 3"/>
+<rect x="494.0" y="401.5" width="60.0" height="16.0" rx="8.0" fill="#172554"/>
+<text x="524.0" y="412.7" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#93c5fd">/unslop</text>
+<text x="562.0" y="413.5" class="sans" font-size="11.2" font-weight="600" fill="#f0f6fc">UI 视觉精修</text>
+<rect x="760.0" y="401.5" width="34.0" height="15.0" rx="7.5" fill="#21262d"/>
+<text x="777.0" y="412.1" text-anchor="middle" class="sans" font-size="8.8" font-weight="500" fill="#a1aab4">按需</text>
+<text x="494" y="430.5" class="sans" font-size="9.8" fill="#8b949e">面向用户的界面：9 步去 AI 味 · 统一视觉系统</text>
+</svg>

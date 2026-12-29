@@ -22,26 +22,15 @@
 
 ## 二、工作流全景图
 
-```mermaid
-flowchart TD
-    S0["0. 项目初始化: git init + setup-matt-pocock-skills"] --> S1["1. 需求拷问: grill-me 对齐决策"]
-    S1 --> P1{"UI 或状态逻辑拿不准?"}
-    P1 -- "是" --> S2["2. 一次性原型: prototype 验证布局或状态机"]
-    P1 -- "否" --> P2{"需要跨会话或拆分任务?"}
-    S2 --> P2
-    P2 -- "需要冻结规格" --> S3A["3a. 固化规格: to-spec 生成三合一 Spec"]
-    S3A --> S3B["3b. 垂直拆票: to-tickets 拆成单会话切片"]
-    P2 -- "仅需拆步交付" --> S3B
-    P2 -- "小改动单会话搞定" --> S4["4. 新开干净会话: implement 执行 TDD + 单票 Review + Commit"]
-    S3B --> S4
-    S4 --> P3{"还有未完成的 Ticket?"}
-    P3 -- "有" --> S4
-    P3 -- "全部完成" --> S5A["5a. 深度审查: /open-code-review 全分支缺陷与影响面分析"]
-    S5A --> S5B["5b. 运行时 QA: /ego-browser 真机点击 + 坏路径验证"]
-    S5B --> S5C["5c. 视觉抛光: /unslop 去 AI 味 + 人类 2 分钟体感验收"]
-```
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/workflow-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="../assets/workflow-light.svg" />
+    <img width="100%" src="../assets/workflow-light.svg" alt="AI Coding Workflow" />
+  </picture>
+</div>
 
-> **核心原则**：并非每个需求都要走完全程。**`to-spec`、`to-tickets`、`prototype`、`/unslop` 均按需启用，拒绝过度工程化。**
+> **核心原则**：并非每个需求都要走完全程。**`prototype`、`to-spec`、`to-tickets` 以及收尾阶段的 `/open-code-review`、`/ego-browser`、`/unslop` 均按需启用，避免过度工程化与无谓的 Token 消耗。**
 
 ---
 
@@ -70,15 +59,15 @@ flowchart TD
 
 ### 阶段 2：用“一次性原型”消灭脑补风险（`prototype`，按需插播）
 
-面对不熟悉的产品品类或复杂状态流转，光看文字很难想象真实手感。动手前先用 `prototype` 低成本试错：
+面对不熟悉的产品品类或复杂状态流转，光看文字很难想象真实手感。动手前先用 `prototype` 低成本试错——**注意它并不是只有“纯 HTML”一种形态，而是按验证目标决定技术形态**：
 
 | 原型类型 | 解决什么问题 | 产物形态 | 怎么用 |
 | :--- | :--- | :--- | :--- |
-| **逻辑原型** | 状态机、业务规则、复杂边界流转对不对 | **单个自包含纯 HTML**（零框架、双击即开，纯逻辑与 DOM 隔离） | 自由点击 + 预设边界剧本，验证完直接把纯逻辑抽进正式设计 |
-| **UI 原型** | 不熟悉的产品 / 重界面功能到底长什么样 | **3 套结构截然不同的可切换变体**（底部悬浮条 + 键盘 `←/→` 切换） | 浏览器里切着挑（如“要 B 的导航 + C 的详情抽屉”） |
+| **逻辑原型** | 状态机、业务规则、复杂边界流转对不对 | **独立可运行 Demo**（通常为单文件纯 HTML 或极简脚本，双击/一键即跑，核心逻辑与外壳隔离） | 自由点击 + 预设边界剧本，验证完直接把纯逻辑抽进正式设计 |
+| **UI 原型** | 不熟悉的产品 / 重界面功能到底长什么样 | **优先用项目真实前端栈**（React/Vue + 现有组件库，在已有页面或 `/prototype/` 临时路由用 `?variant=` 切换 3 套结构迥异的变体） | 放在真实导航与数据密度里切着挑（如“要 B 的导航 + C 的详情抽屉”） |
 
 > [!TIP]
-> **空目录新项目技巧**：连前端脚手架都还没建时，做 UI 原型可以直接指定生成**单个纯 HTML 文件**的 3 变体预览（10 秒出稿、零 `node_modules`）；技术栈已定死则先搭 1 分钟空白脚手架再在真实路由里跑原型。拍板后原型归档到临时分支留底，不直接当正式代码上线。
+> **空目录新项目技巧**：只有连前端脚手架都还没建时，做 UI 原型才退化成**单个纯 HTML 文件**的 3 变体预览（10 秒出稿、零 `node_modules`）；技术栈已定死则先搭 1 分钟空白脚手架再在真实路由里跑原型。拍板后原型归档到临时分支留底，不直接当正式代码上线。
 
 ---
 
@@ -106,9 +95,12 @@ flowchart TD
 ### 阶段 4：干净会话执行（`implement` = TDD + 单票双轴 Review + Commit）
 
 > [!IMPORTANT]
-> **最容易踩的坑**：千万不要在刚聊完 `grill-me` 和 `to-spec` 的长会话里直接开写所有票！务必**每张 Ticket 新开一个干净会话**，彻底隔离上下文噪音。
+> **务实的会话管理策略（“2 会话制”，别盲目开一堆会话）**：
+> - **规划完切 1 次新会话**：从 `grill-me` / `to-spec` 的探索会话切到 1 个**新的执行会话**，甩掉前面被否决的讨论噪音（这一刀性价比最高）。
+> - **执行期复用同一个会话逐票推进**：在同一个执行会话里按切片依次完成——做完票 1 → 测试 + Review + 你确认 + Commit → 再继续票 2，既省冷启动 Token，又避免侧边栏会话爆炸。
+> - **只在 2 种信号出现时才 `/compact` 或再换新会话**：① 上下文明显变重（连做多张大票或调试刷了满屏报错日志）；② 当前票写歪回滚了，需要彻底清掉脏记忆。
 
-每个执行会话按 4 步走：
+每张切片按 4 步走：
 1. **拉票确认**：读入单张无前置阻塞的 Ticket，先报标题核对目标。
 2. **高层 Seam TDD（红 → 绿垂直循环）**：
    - 只在预确认的公开接缝（Seam）上测**对外可观察行为**，绝不测私有方法、绝不 Mock 自己的内部模块（只 Mock 第三方支付/邮件/时间等真正系统边界）；
@@ -119,33 +111,31 @@ flowchart TD
 
 ---
 
-### 阶段 5：整单深度审查、运行时 QA 与视觉抛光
+### 阶段 5：整单验收与收尾（必过基线 + 三项按需增强）
 
-单票都做完后，三大扩展 Skill 正式接棒，把最后三道质量关锁死：
+所有切片完成后，**每次必过的最小基线**只有一项：跑通 **`lint / format + typecheck + 全量测试 + production build`**，加你本人 2 分钟黑盒确认主流程。
 
-#### 5a. 合并前深度审查：`/open-code-review`
-Matt Pocock 自带的 `code-review` 轻快适合**单票把关**；等整个 feature 分支开发完成、准备合主干或提 PR 前，用 **`/open-code-review`** 做工业级总审：
+至于下面三个扩展 Skill，都属于**耗时且偏费 Token 的重武器，严格按需挂载，不要逢改必跑**：
 
+#### 5a. 深度审查（按需）：`/open-code-review`
+- **何时值得开**：大改动分支、核心后端/安全/资金逻辑、或准备发正式 PR 想做跨模型交叉排雷时（普通小需求靠阶段 4 自带的轻量 `code-review` 即可）。
 - **带着业务上下文审查**：直接把 `.scratch/<feature>/spec.md` 作为 `--background-file` 传给 OCR，让它真正理解“为什么要这么改”。
 - **双模式按需选**：
   - **原生模式（`/open-code-review`）**：支持独立配置的 LLM Provider（甚至指定**另一个模型**做跨模型交叉审查，打破单模型盲区），并且默认开启 **`--analysis` 行为与影响面分析**——不仅给行级 Bug/安全问题，还会明确告诉你这次改动会影响哪些现有用户流程和上游调用方。
   - **委托模式（`open-code-review-delegate`）**：不想单独配 API Key 时，由 OCR CLI 负责精准选文件、解析项目自定义规则（`.opencodereview/rule.json`）并强制保证文件覆盖率，复用当前宿主 Agent 的模型完成审查。
 - **先核实再修复**：把每条 Review 意见当作待验证断言，复现确认后再动手修，不盲目乱改。
 
-#### 5b. 真实浏览器运行时 QA：`/ego-browser`
-TDD 和静态 Review 都看不到真实浏览器的渲染与前后端联调状态。用 **`/ego-browser`**（支持复用已登录态与人机协作的 Chromium 浏览器）让 AI 当一次真实 QA：
-
+#### 5b. 真实浏览器运行时 QA（按需）：`/ego-browser`
+- **何时值得开**：重交互前端、多页面前后端联调、需要复用真实登录态走完整流程，或想自动化复现疑难页面 Bug 时（简单页面改动自己顺手点两下反而更快更省 Token）。
 - 启动本地或测试环境服务，对照 `spec.md` 的 `User Stories` 逐条**真实点击操作、填表单、截屏验看**；
 - 核对 **Console 零报错 + Network 零异常 4xx/5xx**；
 - **刻意测 3 类坏路径（Unhappy Path）**：空数据/首次进入态、非法输入/接口报错时的提示与降级、操作中途刷新页面后状态是否丢失；
-- 遇到需要登录授权或人眼确认的节点，因为共享浏览器上下文，你可以直接在界面里顺手接力，体验丝滑。
+- 遇到需要登录授权或人眼确认的节点，因为共享浏览器上下文，你可以直接在界面里顺手接力。
 
-#### 5c. UI 视觉抛光：`/unslop` + 人类 2 分钟体感验收
-功能与逻辑彻底稳定后，如果涉及面向用户的界面，对核心页面跑一轮 **`/unslop`**：
-
+#### 5c. UI 视觉抛光（按需）：`/unslop`
+- **何时值得开**：面向真实用户的核心页面、落地页或重展示界面，觉得有明显“AI 模板味”时；纯后台工具或小逻辑改动直接跳过。
 - **先定 5 行专属视觉方向**：从产品本身提炼 `Product / Character / World / Moments / Signature`（拒绝空洞的“现代、高级、简洁”模板词），确认方向后再动手；
-- **按 9 个 Pass 顺序系统精修**：`Spacing（4px 网格）→ Color（克制中性阶 + 单一强调色，去紫蓝渐变/发光）→ Icons（去 Emoji，统一线性图标）→ Copy（去 AI 营销腔）→ Type → Layout → Details → Visuals → Motion`；
-- **最后你本人花 2 分钟当真实用户走一遍主流程**：确认交互顺手、数据真实、观感舒适，正式合入主干。
+- **按 9 个 Pass 顺序系统精修**：`Spacing（4px 网格）→ Color（克制中性阶 + 单一强调色，去紫蓝渐变/发光）→ Icons（去 Emoji，统一线性图标）→ Copy（去 AI 营销腔）→ Type → Layout → Details → Visuals → Motion`。
 
 ---
 
@@ -153,11 +143,11 @@ TDD 和静态 Review 都看不到真实浏览器的渲染与前后端联调状�
 
 | 任务规模与场景 | 推荐链路 | 可跳过的环节 |
 | :--- | :--- | :--- |
-| **小需求 / Bug 修复**（30 分钟内，单会话） | `grill-me`（1~2 轮） → 直接编码/`tdd` → 单票 `code-review` | 跳过 `prototype`、`to-spec`、`to-tickets`、`/unslop` |
-| **中型功能，边界复杂但代码量适中** | `grill-me` → `to-spec` → **新会话** `implement` → `/open-code-review` + `/ego-browser` | 跳过 `to-tickets`（单会话够装） |
-| **中型功能，需求已清但工作量大** | `grill-me` → `to-tickets` → **每票新会话** `implement` → `/open-code-review` + `/ego-browser` | 跳过 `to-spec`（直接从对话拆票） |
-| **陌生品类 / 重 UI 大项目** | `grill-me` → `prototype` → `to-spec` → `to-tickets` → **每票新会话** `implement` → `/open-code-review` → `/ego-browser` → `/unslop` | 无，全链路闭环 |
-| **全仓破坏性重构 / 核心后端 PR** | `grill-me` → `to-tickets`（Expand–Contract） → **每批新会话** `implement` → `/open-code-review`（含 `--analysis` 影响面分析） | 跳过 `prototype`、`/unslop` |
+| **小需求 / Bug 修复**（30 分钟内） | `grill-me`（1~2 轮） → 直接编码/`tdd` → 单票 `code-review` → Build & 人工确认 | 跳过 `prototype`、`to-spec`、`to-tickets` 及所有阶段 5 扩展项 |
+| **中型功能，边界复杂但代码量适中** | `grill-me` → `to-spec` → **切 1 次新会话** `implement` → Build & 人工确认 | 跳过 `to-tickets`；按复杂度决定是否加 `/open-code-review` 或 `/ego-browser` |
+| **中型功能，需求已清但工作量大** | `grill-me` → `to-tickets` → **同执行会话逐票确认** `implement` → Build & 人工确认 | 跳过 `to-spec`；上下文变重时再 `/compact` 或换会话 |
+| **陌生品类 / 重 UI 大项目** | `grill-me` → `prototype` → `to-spec` → `to-tickets` → **新执行会话逐票** `implement` → 按需挂载 `/open-code-review` / `/ego-browser` / `/unslop` | 按页面重要度按需挑选阶段 5 工具 |
+| **全仓破坏性重构 / 核心后端 PR** | `grill-me` → `to-tickets`（Expand–Contract） → **分批** `implement` → `/open-code-review`（含 `--analysis` 影响面分析） | 跳过 `prototype`、`/ego-browser`、`/unslop` |
 
 ---
 
@@ -192,4 +182,4 @@ TDD 和静态 Review 都看不到真实浏览器的渲染与前后端联调状�
 
 ## 六、一句话速记口诀
 
-**基于 `mattpocock/skills` 搭脊柱：先拷问定边界，拿不准出原型；跨会话写 Spec、垂直拆小票；一票一新会话、高层 Seam 跑 TDD；合并前上 `/open-code-review` 查缺陷和影响面，用 `/ego-browser` 真跑验坏路，最后 `/unslop` 去 AI 味收尾。**
+**基于 `mattpocock/skills` 搭脊柱：先拷问定边界，拿不准出原型；跨会话写 Spec、垂直拆小票；切新执行会话逐票确认跑 TDD（上下文过长再 `/compact` 或换会话），写歪就回滚补文档；合并前守住 Build/测试基线，按需挂载 `/open-code-review`、`/ego-browser` 和 `/unslop`。**
