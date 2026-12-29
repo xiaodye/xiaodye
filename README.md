@@ -23,6 +23,8 @@
 - **[resume-studio](https://github.com/xiaodye/resume-studio)**：纯前端 A4 简历工作台，支持所见即所得直编与原生高清 PDF 导出 · [在线体验](https://resume.x-pages.cc.cd/)
 - **[3D-rainy-night-konbini](https://github.com/xiaodye/3D-rainy-night-konbini)**：Three.js 实时渲染的交互式 3D 雨夜便利店微缩景观 · [在线体验](https://rainy-night-konbini.vercel.app)
 
+日常开发实践着自己整理的一套 **[AI 辅助编程工程工作流](./docs/ai-coding-workflow.md)**（基于 `mattpocock/skills`、`open-code-review`、`ego-browser` 与 `unslop`）。
+
 ## Toolbox
 
 <p align="center">
