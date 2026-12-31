@@ -4,23 +4,23 @@
 <text x="24" y="35" class="sans" font-size="16" font-weight="600" fill="#1f2328">AI Token Usage</text>
 <rect x="152" y="20" width="127" height="20" rx="10" fill="#eff6ff"/>
 <text x="215.4" y="33.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#1d4ed8">Since 2026-06-25</text>
-<text x="816" y="34" text-anchor="end" class="mono" font-size="11" fill="#656d76">Updated 2026-12-31</text>
+<text x="816" y="34" text-anchor="end" class="mono" font-size="11" fill="#656d76">Updated 2027-01-01</text>
 <rect x="24.0" y="54" width="189.0" height="62" rx="8" fill="#f6f8fa" stroke="#e6ebf1" stroke-width="1"/>
 <text x="36.0" y="71" class="sans" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#656d76">TOTAL TOKENS</text>
-<text x="36.0" y="93" class="mono" font-size="19" font-weight="700" fill="#1f2328">2.56B</text>
-<text x="36.0" y="107" class="sans" font-size="10" fill="#656d76">147.9M in · 10.0M out</text>
+<text x="36.0" y="93" class="mono" font-size="19" font-weight="700" fill="#1f2328">2.90B</text>
+<text x="36.0" y="107" class="sans" font-size="10" fill="#656d76">150.5M in · 11.7M out</text>
 <rect x="225.0" y="54" width="189.0" height="62" rx="8" fill="#f6f8fa" stroke="#e6ebf1" stroke-width="1"/>
 <text x="237.0" y="71" class="sans" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#656d76">CACHE HIT RATE</text>
-<text x="237.0" y="93" class="mono" font-size="19" font-weight="700" fill="#1f2328">94.2%</text>
-<text x="237.0" y="107" class="sans" font-size="10" fill="#656d76">2.40B cached</text>
+<text x="237.0" y="93" class="mono" font-size="19" font-weight="700" fill="#1f2328">94.8%</text>
+<text x="237.0" y="107" class="sans" font-size="10" fill="#656d76">2.73B cached</text>
 <rect x="426.0" y="54" width="189.0" height="62" rx="8" fill="#f6f8fa" stroke="#e6ebf1" stroke-width="1"/>
 <text x="438.0" y="71" class="sans" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#656d76">ACTIVE DAYS</text>
-<text x="438.0" y="93" class="mono" font-size="19" font-weight="700" fill="#1f2328">95d</text>
-<text x="438.0" y="107" class="sans" font-size="10" fill="#656d76">4d streak · Best 41d</text>
+<text x="438.0" y="93" class="mono" font-size="19" font-weight="700" fill="#1f2328">96d</text>
+<text x="438.0" y="107" class="sans" font-size="10" fill="#656d76">5d streak · Best 41d</text>
 <rect x="627.0" y="54" width="189.0" height="62" rx="8" fill="#f6f8fa" stroke="#e6ebf1" stroke-width="1"/>
 <text x="639.0" y="71" class="sans" font-size="9.5" font-weight="600" letter-spacing="0.5" fill="#656d76">MESSAGES</text>
-<text x="639.0" y="93" class="mono" font-size="19" font-weight="700" fill="#1f2328">15.2K</text>
-<text x="639.0" y="107" class="sans" font-size="10" fill="#656d76">Avg 27.0M / day</text>
+<text x="639.0" y="93" class="mono" font-size="19" font-weight="700" fill="#1f2328">17.0K</text>
+<text x="639.0" y="107" class="sans" font-size="10" fill="#656d76">Avg 30.2M / day</text>
 <text x="65.0" y="142" class="sans" font-size="10" fill="#656d76">Jan</text>
 <text x="123.0" y="142" class="sans" font-size="10" fill="#656d76">Feb</text>
 <text x="181.0" y="142" class="sans" font-size="10" fill="#656d76">Mar</text>
@@ -271,10 +271,10 @@
 <rect x="543.5" y="148.0" width="11.5" height="11.5" rx="2.2" fill="#ebedf0"><title>2026-08-23: 0 tokens</title></rect>
 <rect x="543.5" y="162.5" width="11.5" height="11.5" rx="2.2" fill="#216e39"><title>2026-08-24: 143.6M tokens</title></rect>
 <rect x="543.5" y="177.0" width="11.5" height="11.5" rx="2.2" fill="#ebedf0"><title>2026-08-25: 0 tokens</title></rect>
-<rect x="543.5" y="191.5" width="11.5" height="11.5" rx="2.2" fill="#216e39"><title>2026-08-26: 44.1M tokens</title></rect>
+<rect x="543.5" y="191.5" width="11.5" height="11.5" rx="2.2" fill="#30a14e"><title>2026-08-26: 44.1M tokens</title></rect>
 <rect x="543.5" y="206.0" width="11.5" height="11.5" rx="2.2" fill="#9be9a8"><title>2026-08-27: 93.6K tokens</title></rect>
 <rect x="543.5" y="220.5" width="11.5" height="11.5" rx="2.2" fill="#ebedf0"><title>2026-08-28: 0 tokens</title></rect>
-<rect x="543.5" y="235.0" width="11.5" height="11.5" rx="2.2" fill="#30a14e"><title>2026-08-29: 12.1M tokens</title></rect>
+<rect x="543.5" y="235.0" width="11.5" height="11.5" rx="2.2" fill="#40c463"><title>2026-08-29: 12.1M tokens</title></rect>
 <rect x="558.0" y="148.0" width="11.5" height="11.5" rx="2.2" fill="#9be9a8"><title>2026-08-30: 830.5K tokens</title></rect>
 <rect x="558.0" y="162.5" width="11.5" height="11.5" rx="2.2" fill="#ebedf0"><title>2026-08-31: 0 tokens</title></rect>
 <rect x="558.0" y="177.0" width="11.5" height="11.5" rx="2.2" fill="#40c463"><title>2026-09-01: 6.8M tokens</title></rect>
@@ -398,8 +398,9 @@
 <rect x="804.5" y="162.5" width="11.5" height="11.5" rx="2.2" fill="#216e39"><title>2026-12-28: 80.2M tokens</title></rect>
 <rect x="804.5" y="177.0" width="11.5" height="11.5" rx="2.2" fill="#30a14e"><title>2026-12-29: 41.0M tokens</title></rect>
 <rect x="804.5" y="191.5" width="11.5" height="11.5" rx="2.2" fill="#40c463"><title>2026-12-30: 7.8M tokens</title></rect>
-<rect x="804.5" y="206.0" width="11.5" height="11.5" rx="2.2" fill="#216e39"><title>2026-12-31: 324.0M tokens</title></rect>
-<text x="65.0" y="263.5" class="sans" font-size="10.5" fill="#656d76">Peak day: 2026-12-31 (324.0M tokens)</text>
+<rect x="804.5" y="206.0" width="11.5" height="11.5" rx="2.2" fill="#216e39"><title>2026-12-31: 413.2M tokens</title></rect>
+<rect x="804.5" y="220.5" width="11.5" height="11.5" rx="2.2" fill="#216e39"><title>2027-01-01: 244.7M tokens</title></rect>
+<text x="65.0" y="263.5" class="sans" font-size="10.5" fill="#656d76">Peak day: 2026-12-31 (413.2M tokens)</text>
 <text x="816" y="263.5" text-anchor="end" class="sans" font-size="10" fill="#656d76">More</text>
 <rect x="721.0" y="254.7" width="10.0" height="10.0" rx="2" fill="#ebedf0"/>
 <rect x="734.0" y="254.7" width="10.0" height="10.0" rx="2" fill="#9be9a8"/>
@@ -412,40 +413,40 @@
 <clipPath id="segbar-light"><rect x="24" y="310" width="396" height="9" rx="4.5"/></clipPath>
 <rect x="24" y="310" width="396" height="9" rx="4.5" fill="#eaeef2"/>
 <g clip-path="url(#segbar-light)">
-<rect x="24.00" y="310" width="167.06" height="9" fill="#2563EB"/>
-<rect x="191.06" y="310" width="94.78" height="9" fill="#7C3AED"/>
-<rect x="285.84" y="310" width="80.24" height="9" fill="#059669"/>
-<rect x="366.08" y="310" width="53.92" height="9" fill="#D97706"/>
+<rect x="24.00" y="310" width="147.80" height="9" fill="#2563EB"/>
+<rect x="171.80" y="310" width="129.51" height="9" fill="#7C3AED"/>
+<rect x="301.31" y="310" width="70.99" height="9" fill="#059669"/>
+<rect x="372.29" y="310" width="47.71" height="9" fill="#D97706"/>
 </g>
 <circle cx="29" cy="334.5" r="4" fill="#2563EB"/>
 <text x="40" y="338" class="sans" font-size="12" font-weight="500" fill="#24292f">Antigravity</text>
 <text x="368" y="338" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#1f2328">1.08B</text>
-<text x="420" y="338" text-anchor="end" class="mono" font-size="11" fill="#656d76">42.2%</text>
+<text x="420" y="338" text-anchor="end" class="mono" font-size="11" fill="#656d76">37.3%</text>
 <circle cx="29" cy="357.5" r="4" fill="#7C3AED"/>
 <text x="40" y="361" class="sans" font-size="12" font-weight="500" fill="#24292f">DeepSeek Harness</text>
-<text x="368" y="361" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#1f2328">613.2M</text>
-<text x="420" y="361" text-anchor="end" class="mono" font-size="11" fill="#656d76">23.9%</text>
+<text x="368" y="361" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#1f2328">947.2M</text>
+<text x="420" y="361" text-anchor="end" class="mono" font-size="11" fill="#656d76">32.7%</text>
 <circle cx="29" cy="380.5" r="4" fill="#059669"/>
 <text x="40" y="384" class="sans" font-size="12" font-weight="500" fill="#24292f">WorkBuddy</text>
 <text x="368" y="384" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#1f2328">519.2M</text>
-<text x="420" y="384" text-anchor="end" class="mono" font-size="11" fill="#656d76">20.3%</text>
+<text x="420" y="384" text-anchor="end" class="mono" font-size="11" fill="#656d76">17.9%</text>
 <circle cx="29" cy="403.5" r="4" fill="#D97706"/>
 <text x="40" y="407" class="sans" font-size="12" font-weight="500" fill="#24292f">Codex</text>
 <text x="368" y="407" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#1f2328">348.8M</text>
-<text x="420" y="407" text-anchor="end" class="mono" font-size="11" fill="#656d76">13.6%</text>
+<text x="420" y="407" text-anchor="end" class="mono" font-size="11" fill="#656d76">12.0%</text>
 <text x="456" y="300" class="sans" font-size="11.5" font-weight="600" fill="#1f2328">Top Models</text>
 <text x="456" y="322" class="mono" font-size="11" fill="#24292f">gemini-4-neon</text>
 <rect x="662.0" y="313.5" width="96.0" height="6" rx="3" fill="#eaeef2"/>
 <rect x="662.0" y="313.5" width="96.0" height="6" rx="3" fill="#2da44e" opacity="0.85"/>
 <text x="816" y="322" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#1f2328">948.2M</text>
-<text x="456" y="346" class="mono" font-size="11" fill="#24292f">deepseek-v4.1-flash</text>
+<text x="456" y="346" class="mono" font-size="11" fill="#24292f">deepseek-flash</text>
 <rect x="662.0" y="337.5" width="96.0" height="6" rx="3" fill="#eaeef2"/>
-<rect x="662.0" y="337.5" width="43.5" height="6" rx="3" fill="#2da44e" opacity="0.85"/>
-<text x="816" y="346" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#1f2328">429.2M</text>
-<text x="456" y="370" class="mono" font-size="11" fill="#24292f">deepseek-flash</text>
+<rect x="662.0" y="337.5" width="64.1" height="6" rx="3" fill="#2da44e" opacity="0.85"/>
+<text x="816" y="346" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#1f2328">633.1M</text>
+<text x="456" y="370" class="mono" font-size="11" fill="#24292f">deepseek-v4.1-flash</text>
 <rect x="662.0" y="361.5" width="96.0" height="6" rx="3" fill="#eaeef2"/>
-<rect x="662.0" y="361.5" width="30.3" height="6" rx="3" fill="#2da44e" opacity="0.85"/>
-<text x="816" y="370" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#1f2328">299.2M</text>
+<rect x="662.0" y="361.5" width="43.5" height="6" rx="3" fill="#2da44e" opacity="0.85"/>
+<text x="816" y="370" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#1f2328">429.2M</text>
 <text x="456" y="394" class="mono" font-size="11" fill="#24292f">gpt-6.1-sol</text>
 <rect x="662.0" y="385.5" width="96.0" height="6" rx="3" fill="#eaeef2"/>
 <rect x="662.0" y="385.5" width="25.3" height="6" rx="3" fill="#2da44e" opacity="0.85"/>
